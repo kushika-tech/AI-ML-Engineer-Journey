@@ -1,0 +1,5 @@
+value = input("Enter a value: ")
+print("Data type:", type(value))
+number = int(value)
+print("Converted value:", number)
+print("New data type:", type(number))
